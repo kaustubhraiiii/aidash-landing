@@ -1,4 +1,4 @@
-import { Button } from "@/components/ds/button";
+import { buttonVariants } from "@/components/ds/button";
 
 const links: [string, string][] = [
   ["Commands", "#commands"],
@@ -29,9 +29,14 @@ export function Nav() {
           </a>
         ))}
       </div>
-      <Button size="sm" variant="secondary" mono>
+      <a
+        href="https://github.com/kaustubhraiiii/aidash-cli"
+        target="_blank"
+        rel="noreferrer noopener"
+        className={`${buttonVariants({ size: "sm", variant: "secondary", mono: true })} no-underline`}
+      >
         GitHub ↗
-      </Button>
+      </a>
     </nav>
   );
 }

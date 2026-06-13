@@ -1,7 +1,7 @@
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
-const buttonVariants = cva(
+export const buttonVariants = cva(
   "inline-flex items-center justify-center gap-2 rounded-full whitespace-nowrap box-border cursor-pointer transition-colors [transition-duration:120ms] ease-out active:translate-y-px disabled:opacity-40 disabled:cursor-not-allowed disabled:active:translate-y-0",
   {
     variants: {

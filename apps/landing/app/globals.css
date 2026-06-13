@@ -1,26 +1,80 @@
 @import "tailwindcss";
 
+@theme {
+  /* fonts (variables set by next/font in layout.tsx) — Geist + Geist Mono for CLI vibe */
+  --font-sans: var(--font-geist), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* brand green ramp */
+  --color-brand-faint: #9CE89C;
+  --color-brand-light: #77DD77;
+  --color-brand-mid: #5BC468;
+  --color-brand-deep: #3FA85A;
+
+  /* brand purple ramp */
+  --color-purple-faint: #C4B5FD;
+  --color-purple-light: #A78BFA;
+  --color-purple-mid: #8B5CF6;
+  --color-purple-deep: #7C3AED;
+
+  /* surfaces */
+  --color-bg-base: #000000;
+  --color-bg-surface: #0A0A0A;
+  --color-bg-elevated: #111111;
+  --color-bg-card: #161616;
+
+  /* borders */
+  --color-border: #222222;
+  --color-border-strong: #333333;
+
+  /* text */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #9CA3AF;
+  --color-text-muted: #6B7280;
+
+  /* accents & status */
+  --color-accent-terminal: #8B5CF6;
+  --color-success: #10B981;
+  --color-error: #EF4444;
+  --color-warning: #F59E0B;
+  --color-cost: #E8A33D;
+
+  /* spacing — 4px base */
+  --spacing: 4px;
+
+  /* radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+
+  /* tracking */
+  --tracking-hero: -0.04em;
+  --tracking-h1: -0.03em;
+  --tracking-h2: -0.02em;
+  --tracking-h3: -0.01em;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* non-utility tokens kept as raw vars */
+  --gradient-brand: linear-gradient(118deg, #3FA85A 0%, #5BC468 32%, #8B5CF6 74%, #7C3AED 100%);
+  --gradient-brand-soft: linear-gradient(118deg, rgba(63,168,90,0.16) 0%, rgba(139,92,246,0.16) 100%);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+html { scroll-behavior: smooth; }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+::selection { background: rgba(63, 168, 90, 0.35); }
+
+/* gradient-clipped text (hero + section headline accents) */
+.text-gradient-brand {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }

@@ -1,0 +1,51 @@
+<!-- @dsCard group="Components" viewport="700x400" name="Terminal & Data" subtitle="TerminalWindow + CostTable, SparklineBar, ScoreMeter, CommandBlock" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body { margin: 0; background: var(--color-bg-base); padding: var(--space-6); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { TerminalWindow, CostTable, SparklineBar, ScoreMeter, CommandBlock } = window.AidashDesignSystem_909875;
+
+const rows = [
+  { date: '2026-06-09', agent: 'claude-code', input: '2.1M', output: '512K', cache: '11.4M', cost: '$12.40' },
+  { date: '2026-06-10', agent: 'claude-code', input: '1.2M', output: '340K', cache: '8.1M', cost: '$8.41' },
+  { date: '2026-06-10', agent: 'gemini-cli', input: '410K', output: '96K', cache: '—', cost: '$1.12' },
+];
+
+const spark = [
+  { label: '06-08', value: 7.92, display: '$7.92' },
+  { label: '06-09', value: 12.4, display: '$12.40' },
+  { label: '06-10', value: 9.53, display: '$9.53' },
+];
+
+function Demo() {
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
+      <TerminalWindow title="aidash — cost">
+        <CostTable rows={rows} />
+        <div style={{ marginTop: 'var(--space-4)' }}>
+          <SparklineBar rows={spark} maxChars={26} />
+        </div>
+      </TerminalWindow>
+      <div style={{ display: 'flex', gap: 'var(--space-6)', alignItems: 'center' }}>
+        <ScoreMeter score={72} label="session 9f3a-22c1" />
+        <CommandBlock style={{ flex: 1 }} command="aidash score --last --verbose" comment="efficiency breakdown for the last session" />
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body>
+</html>

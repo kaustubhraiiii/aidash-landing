@@ -1,0 +1,18 @@
+/* aidash spacing (4px base) + corner radii. */
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  --radius-sm: 4px;   /* code blocks, table cells */
+  --radius-md: 8px;   /* cards, terminal windows */
+  --radius-lg: 12px;  /* large containers */
+  --radius-pill: 9999px; /* CTAs, badges */
+}

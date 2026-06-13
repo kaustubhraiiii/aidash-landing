@@ -1,0 +1,47 @@
+/* aidash typography — Inter for UI, JetBrains Mono for ALL data
+   (costs, token counts, session IDs, terminal output).
+   Large headlines track tight: -0.03em to -0.05em. */
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* ---- Sizes ---- */
+  --text-hero-size: 72px;
+  --text-h1-size: 48px;
+  --text-h2-size: 32px;
+  --text-h3-size: 20px;
+  --text-body-size: 16px;
+  --text-small-size: 14px;
+  --text-mono-size: 14px;
+  --text-mono-lg-size: 20px;
+
+  /* ---- Weights ---- */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  /* ---- Line heights ---- */
+  --leading-tight: 1.05;
+  --leading-snug: 1.2;
+  --leading-normal: 1.5;
+
+  /* ---- Tracking ---- */
+  --tracking-hero: -0.04em;
+  --tracking-h1: -0.03em;
+  --tracking-h2: -0.02em;
+  --tracking-h3: -0.01em;
+  --tracking-normal: 0;
+
+  /* ---- Composed roles (use with `font:` shorthand) ---- */
+  --text-hero: var(--weight-black) var(--text-hero-size)/var(--leading-tight) var(--font-sans);
+  --text-h1: var(--weight-bold) var(--text-h1-size)/var(--leading-snug) var(--font-sans);
+  --text-h2: var(--weight-semibold) var(--text-h2-size)/var(--leading-snug) var(--font-sans);
+  --text-h3: var(--weight-semibold) var(--text-h3-size)/var(--leading-snug) var(--font-sans);
+  --text-body: var(--weight-regular) var(--text-body-size)/var(--leading-normal) var(--font-sans);
+  --text-small: var(--weight-regular) var(--text-small-size)/var(--leading-normal) var(--font-sans);
+  --text-mono: var(--weight-regular) var(--text-mono-size)/var(--leading-normal) var(--font-mono);
+  --text-mono-lg: var(--weight-medium) var(--text-mono-lg-size)/var(--leading-snug) var(--font-mono);
+}

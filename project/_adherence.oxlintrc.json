@@ -1,0 +1,299 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/core/**",
+              "components/terminal/**",
+              "ui_kits/landing/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Inter|JetBrains Mono))/i]",
+        "message": "Font not provided by the design system. Available: Inter, JetBrains Mono."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|children|style|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: variant, children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:agent|good|ok|poor|terminal)$/]",
+        "message": "<Badge> variant must be one of 'agent' | 'good' | 'ok' | 'poor' | 'terminal'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|mono|disabled|onClick|children|style|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, mono, disabled, onClick, children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|secondary|ghost)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'secondary' | 'ghost'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CommandBlock'] > JSXAttribute > JSXIdentifier[name!=/^(?:command|comment|style|key|ref|className|style|children)$/]",
+        "message": "<CommandBlock> doesn't accept that prop. Declared props: command, comment, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CostTableRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:date|agent|input|output|cache|cost|key|ref|className|style|children)$/]",
+        "message": "<CostTableRow> doesn't accept that prop. Declared props: date, agent, input, output, cache, cost."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ScoreMeter'] > JSXAttribute > JSXIdentifier[name!=/^(?:score|label|size|style|key|ref|className|style|children)$/]",
+        "message": "<ScoreMeter> doesn't accept that prop. Declared props: score, label, size, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ScoreMeter'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<ScoreMeter> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SparklineBarRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|value|display|key|ref|className|style|children)$/]",
+        "message": "<SparklineBarRow> doesn't accept that prop. Declared props: label, value, display."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TerminalWindow'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|children|style|key|ref|className|style|children)$/]",
+        "message": "<TerminalWindow> doesn't accept that prop. Declared props: title, children, style."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "CommandBlock": {
+        "replaces": []
+      },
+      "CostTableRow": {
+        "replaces": []
+      },
+      "ScoreMeter": {
+        "replaces": []
+      },
+      "SparklineBarRow": {
+        "replaces": []
+      },
+      "TerminalWindow": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--accent-primary",
+      "--accent-primary-hover",
+      "--accent-secondary",
+      "--accent-secondary-hover",
+      "--border-default",
+      "--border-emphasis",
+      "--color-accent-terminal",
+      "--color-bg-base",
+      "--color-bg-card",
+      "--color-bg-elevated",
+      "--color-bg-surface",
+      "--color-border",
+      "--color-border-strong",
+      "--color-brand-deep",
+      "--color-brand-faint",
+      "--color-brand-light",
+      "--color-brand-mid",
+      "--color-cost",
+      "--color-error",
+      "--color-purple-deep",
+      "--color-purple-faint",
+      "--color-purple-light",
+      "--color-purple-mid",
+      "--color-success",
+      "--color-text-muted",
+      "--color-text-primary",
+      "--color-text-secondary",
+      "--color-warning",
+      "--font-mono",
+      "--font-sans",
+      "--gradient-brand",
+      "--gradient-brand-soft",
+      "--leading-normal",
+      "--leading-snug",
+      "--leading-tight",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-pill",
+      "--radius-sm",
+      "--score-good",
+      "--score-ok",
+      "--score-poor",
+      "--space-1",
+      "--space-12",
+      "--space-16",
+      "--space-2",
+      "--space-24",
+      "--space-3",
+      "--space-4",
+      "--space-6",
+      "--space-8",
+      "--surface-card",
+      "--surface-elevated",
+      "--surface-page",
+      "--surface-raised",
+      "--text-body",
+      "--text-body-size",
+      "--text-default",
+      "--text-faint",
+      "--text-h1",
+      "--text-h1-size",
+      "--text-h2",
+      "--text-h2-size",
+      "--text-h3",
+      "--text-h3-size",
+      "--text-hero",
+      "--text-hero-size",
+      "--text-mono",
+      "--text-mono-lg",
+      "--text-mono-lg-size",
+      "--text-mono-size",
+      "--text-small",
+      "--text-small-size",
+      "--text-subtle",
+      "--tracking-h1",
+      "--tracking-h2",
+      "--tracking-h3",
+      "--tracking-hero",
+      "--tracking-normal",
+      "--weight-black",
+      "--weight-bold",
+      "--weight-medium",
+      "--weight-regular",
+      "--weight-semibold"
+    ],
+    "tokenKinds": {
+      "--color-brand-faint": "color",
+      "--color-brand-light": "color",
+      "--color-brand-mid": "color",
+      "--color-brand-deep": "color",
+      "--color-purple-faint": "color",
+      "--color-purple-light": "color",
+      "--color-purple-mid": "color",
+      "--color-purple-deep": "color",
+      "--gradient-brand": "color",
+      "--gradient-brand-soft": "color",
+      "--color-bg-base": "color",
+      "--color-bg-surface": "color",
+      "--color-bg-elevated": "color",
+      "--color-bg-card": "color",
+      "--color-border": "color",
+      "--color-border-strong": "color",
+      "--color-text-primary": "font",
+      "--color-text-secondary": "font",
+      "--color-text-muted": "font",
+      "--color-accent-terminal": "color",
+      "--color-success": "color",
+      "--color-error": "color",
+      "--color-warning": "color",
+      "--color-cost": "color",
+      "--surface-page": "color",
+      "--surface-raised": "color",
+      "--surface-elevated": "color",
+      "--surface-card": "color",
+      "--text-default": "font",
+      "--text-subtle": "font",
+      "--text-faint": "font",
+      "--accent-primary": "color",
+      "--accent-primary-hover": "color",
+      "--accent-secondary": "color",
+      "--accent-secondary-hover": "color",
+      "--border-default": "color",
+      "--border-emphasis": "color",
+      "--score-poor": "color",
+      "--score-ok": "color",
+      "--score-good": "color",
+      "--font-sans": "font",
+      "--font-mono": "font",
+      "--text-hero-size": "font",
+      "--text-h1-size": "font",
+      "--text-h2-size": "font",
+      "--text-h3-size": "font",
+      "--text-body-size": "font",
+      "--text-small-size": "font",
+      "--text-mono-size": "font",
+      "--text-mono-lg-size": "font",
+      "--weight-regular": "font",
+      "--weight-medium": "font",
+      "--weight-semibold": "font",
+      "--weight-bold": "font",
+      "--weight-black": "font",
+      "--leading-tight": "font",
+      "--leading-snug": "font",
+      "--leading-normal": "font",
+      "--tracking-hero": "font",
+      "--tracking-h1": "font",
+      "--tracking-h2": "font",
+      "--tracking-h3": "font",
+      "--tracking-normal": "font",
+      "--text-hero": "font",
+      "--text-h1": "font",
+      "--text-h2": "font",
+      "--text-h3": "font",
+      "--text-body": "font",
+      "--text-small": "font",
+      "--text-mono": "font",
+      "--text-mono-lg": "font",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-6": "spacing",
+      "--space-8": "spacing",
+      "--space-12": "spacing",
+      "--space-16": "spacing",
+      "--space-24": "spacing",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-pill": "radius"
+    },
+    "fontFamilies": [
+      "Inter",
+      "JetBrains Mono"
+    ]
+  }
+}

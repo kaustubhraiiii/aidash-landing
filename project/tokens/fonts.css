@@ -1,0 +1,6 @@
+/* aidash webfonts — Inter (UI) + JetBrains Mono (data/terminal).
+   These are the exact brand fonts named in the brief; both served from Google Fonts.
+   If self-hosted binaries are needed, drop .woff2 files in assets/fonts/ and
+   replace these imports with @font-face rules. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');

@@ -1,0 +1,33 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Score Scale" subtitle="0–100 efficiency score: red < 50, yellow 50–75, green > 75" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--color-bg-base); display: flex; gap: var(--space-6); padding: var(--space-6); align-items: center; }
+  .score { flex: 1; text-align: center; }
+  .num { font-family: var(--font-mono); font-size: 40px; font-weight: 600; }
+  .bar { height: 3px; border-radius: var(--radius-pill); background: var(--color-bg-card); margin-top: var(--space-2); overflow: hidden; }
+  .bar i { display: block; height: 100%; }
+  .lbl { font-family: var(--font-mono); font-size: 11px; color: var(--color-text-muted); margin-top: var(--space-2); }
+</style>
+</head>
+<body>
+  <div class="score">
+    <div class="num" style="color: var(--score-poor);">34<span style="font-size:18px;color:var(--color-text-muted);">/100</span></div>
+    <div class="bar"><i style="width: 34%; background: var(--score-poor);"></i></div>
+    <div class="lbl">poor &lt; 50</div>
+  </div>
+  <div class="score">
+    <div class="num" style="color: var(--score-ok);">72<span style="font-size:18px;color:var(--color-text-muted);">/100</span></div>
+    <div class="bar"><i style="width: 72%; background: var(--score-ok);"></i></div>
+    <div class="lbl">ok 50–75</div>
+  </div>
+  <div class="score">
+    <div class="num" style="color: var(--score-good);">91<span style="font-size:18px;color:var(--color-text-muted);">/100</span></div>
+    <div class="bar"><i style="width: 91%; background: var(--score-good);"></i></div>
+    <div class="lbl">good &gt; 75</div>
+  </div>
+</body>
+</html>

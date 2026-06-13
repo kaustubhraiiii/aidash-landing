@@ -1,0 +1,22 @@
+<!-- @dsCard group="Brand" viewport="700x170" name="Data-Viz Motif" subtitle="█-character sparkbars in the green ramp — lightest = lowest" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--color-bg-base); padding: var(--space-6); font-family: var(--font-mono); font-size: 14px; }
+  .row { display: grid; grid-template-columns: 70px 1fr 70px; gap: var(--space-4); align-items: center; padding: 3px 0; }
+  .d { color: var(--color-text-muted); font-size: 12px; }
+  .c { color: var(--color-text-secondary); text-align: right; font-size: 12px; }
+  .bars { letter-spacing: -1px; white-space: nowrap; overflow: hidden; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="d">06-06</span><span class="bars" style="color: var(--color-brand-faint);">████████</span><span class="c">$2.14</span></div>
+  <div class="row"><span class="d">06-07</span><span class="bars" style="color: var(--color-brand-light);">██████████████</span><span class="c">$4.88</span></div>
+  <div class="row"><span class="d">06-08</span><span class="bars" style="color: var(--color-brand-mid);">██████████████████████</span><span class="c">$7.92</span></div>
+  <div class="row"><span class="d">06-09</span><span class="bars" style="color: var(--color-brand-deep);">██████████████████████████████████</span><span class="c">$12.40</span></div>
+  <div class="row"><span class="d">06-10</span><span class="bars" style="color: var(--color-brand-mid);">████████████████████</span><span class="c">$6.95</span></div>
+</body>
+</html>

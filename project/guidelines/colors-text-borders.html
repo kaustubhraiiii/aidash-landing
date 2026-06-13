@@ -1,0 +1,28 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Text & Borders" subtitle="Three text levels on black; hairline borders at #222/#333" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--color-bg-base); font-family: var(--font-sans); display: flex; gap: var(--space-6); padding: var(--space-6); align-items: stretch; }
+  .col { flex: 1.4; display: flex; flex-direction: column; gap: var(--space-2); justify-content: center; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; }
+  .row .t { font-size: 18px; font-weight: 500; }
+  .row code { font-family: var(--font-mono); font-size: 11px; color: var(--color-text-muted); }
+  .borders { flex: 1; display: flex; flex-direction: column; gap: var(--space-3); justify-content: center; }
+  .bx { border-radius: var(--radius-md); background: var(--color-bg-surface); padding: var(--space-3); font-family: var(--font-mono); font-size: 11px; color: var(--color-text-muted); }
+</style>
+</head>
+<body>
+  <div class="col">
+    <div class="row"><span class="t" style="color: var(--color-text-primary);">Primary text</span><code>#FFFFFF</code></div>
+    <div class="row"><span class="t" style="color: var(--color-text-secondary);">Secondary text</span><code>#9CA3AF</code></div>
+    <div class="row"><span class="t" style="color: var(--color-text-muted);">Muted text</span><code>#6B7280</code></div>
+  </div>
+  <div class="borders">
+    <div class="bx" style="border: 1px solid var(--color-border);">border #222222</div>
+    <div class="bx" style="border: 1px solid var(--color-border-strong);">border-strong #333333</div>
+  </div>
+</body>
+</html>

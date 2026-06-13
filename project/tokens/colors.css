@@ -1,0 +1,67 @@
+/* aidash color tokens — dark-mode-first developer product.
+   Brand is a GREEN→PURPLE duotone: green is the CLI/anchor + primary CTA,
+   purple is the aidash-ui (live dashboard) accent. The ascending-bar logo
+   ramps from green (short bars) to purple (tall bars). Used together they read
+   as one identity — green = the data, purple = the dashboard reading it. */
+
+:root {
+  /* ---- Brand green (logo short bars + anchor, lightest → deepest) ---- */
+  --color-brand-faint: #9CE89C;  /* bar 1 */
+  --color-brand-light: #77DD77;  /* bar 2 · wordmark "dash" green half */
+  --color-brand-mid: #5BC468;    /* bar 3 */
+  --color-brand-deep: #3FA85A;   /* bar 4 anchor · wordmark "ai" · primary CTA */
+
+  /* ---- Brand purple (logo tall bars + aidash-ui accent, lightest → deepest) ---- */
+  --color-purple-faint: #C4B5FD; /* tint · heatmap low fill */
+  --color-purple-light: #A78BFA; /* wordmark "dash" purple half · trend bars */
+  --color-purple-mid: #8B5CF6;   /* aidash-ui anchor · table headers · links */
+  --color-purple-deep: #7C3AED;  /* tallest bar · deepest fills */
+
+  /* ---- Duotone gradient (headline accents, logo bars, dividers) ---- */
+  --gradient-brand: linear-gradient(118deg, var(--color-brand-deep) 0%, var(--color-brand-mid) 32%, var(--color-purple-mid) 74%, var(--color-purple-deep) 100%); /* @kind color */
+  --gradient-brand-soft: linear-gradient(118deg, rgba(63,168,90,0.16) 0%, rgba(139,92,246,0.16) 100%); /* @kind color */
+
+  /* ---- Surfaces (near-black, on-surface stacking — never light cards) ---- */
+  --color-bg-base: #000000;
+  --color-bg-surface: #0A0A0A;
+  --color-bg-elevated: #111111;
+  --color-bg-card: #161616;
+
+  /* ---- Borders ---- */
+  --color-border: #222222;
+  --color-border-strong: #333333;
+
+  /* ---- Text ---- */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #9CA3AF;
+  --color-text-muted: #6B7280;
+
+  /* ---- Accents & status ---- */
+  --color-accent-terminal: #8B5CF6;  /* alias of purple-mid (kept for back-compat) */
+  --color-success: #10B981;
+  --color-error: #EF4444;
+  --color-warning: #F59E0B;
+  --color-cost: #E8A33D;             /* amber — cost figures in dashboard tables */
+
+  /* ---- Semantic aliases ---- */
+  --surface-page: var(--color-bg-base);
+  --surface-raised: var(--color-bg-surface);
+  --surface-elevated: var(--color-bg-elevated);
+  --surface-card: var(--color-bg-card);
+
+  --text-default: var(--color-text-primary);
+  --text-subtle: var(--color-text-secondary);
+  --text-faint: var(--color-text-muted);
+
+  --accent-primary: var(--color-brand-deep);
+  --accent-primary-hover: var(--color-brand-mid);
+  --accent-secondary: var(--color-purple-mid);        /* aidash-ui accent */
+  --accent-secondary-hover: var(--color-purple-light);
+  --border-default: var(--color-border);
+  --border-emphasis: var(--color-border-strong);
+
+  /* ---- Score scale (0–100 efficiency score) ---- */
+  --score-poor: var(--color-error);     /* < 50 */
+  --score-ok: var(--color-warning);     /* 50–75 */
+  --score-good: var(--color-brand-deep);/* > 75 */
+}

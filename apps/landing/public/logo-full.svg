@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 48" fill="none" role="img" aria-label="aidash">
+
+  <rect x="0" y="34" width="9" height="14" rx="2" fill="#5BC468"></rect>
+  <rect x="13" y="26" width="9" height="22" rx="2" fill="#3FA85A"></rect>
+  <rect x="26" y="16" width="9" height="32" rx="2" fill="#8B5CF6"></rect>
+  <rect x="39" y="4" width="9" height="44" rx="2" fill="#7C3AED"></rect>
+
+  <text x="60" y="38" font-family="Inter, -apple-system, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.03em">
+    <tspan fill="#3FA85A">ai</tspan><tspan fill="#A78BFA">dash</tspan>
+  </text>
+</svg>

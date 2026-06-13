@@ -58,7 +58,7 @@ export function Commands() {
         title="cost"
         desc="Costs by day, week, month, model, or agent. Computed against live model pricing, not estimates."
       >
-        <div className={MONO}>
+        <div className={`${MONO} whitespace-pre`}>
           <div>
             <span className="text-text-muted">JUNE 2026</span>
           </div>
@@ -110,7 +110,7 @@ export function Commands() {
       >
         <div className="flex gap-6 items-center">
           <ScoreMeter score={52} label="session e511961b" size="sm" />
-          <div className="font-mono text-[12px] text-text-secondary leading-[1.7]">
+          <div className="font-mono text-[12px] text-text-secondary leading-[1.7] whitespace-pre">
             <div>
               prompt ratio{"    "}
               <span className="text-text-primary">0.79</span>{" "}
@@ -136,7 +136,7 @@ export function Commands() {
         title="rates"
         desc="The pricing table aidash computes against. Updated from public price lists; works offline once cached."
       >
-        <div className={MONO}>
+        <div className={`${MONO} whitespace-pre`}>
           <div>
             <span className="text-text-muted">MODEL</span>
             {"         "}
